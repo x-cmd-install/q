@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,577 · **Forks**: 107 · **Open issues**: 114 · **Contributors**: 25
+- **Stars**: 2,577 · **Forks**: 108 · **Open issues**: 114 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 52 · **Open PRs**: 7 · **Closed issues**: 99 · **Open issues**: 15 · **Commits**: 583
+- **Releases**: 58 · **Merged PRs**: 52 · **Open PRs**: 8 · **Closed issues**: 99 · **Open issues**: 15 · **Commits**: 583
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 16 | 5 | 1 | 1 | 24 |
-| 90d | 2026-10-02 | 0 | 16 | 6 | 1 | 1 | 24 |
-| last180d | 2026-07-04 | 0 | 17 | 7 | 2 | 1 | 25 |
-| 360d | 2026-01-05 | 1 | 22 | 7 | 9 | 3 | 35 |
-| last720d | 2025-01-10 | 5 | 36 | 7 | 23 | 6 | 110 |
+| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 16 | 6 | 1 | 1 | 24 |
+| 90d | 2026-10-03 | 0 | 16 | 7 | 1 | 1 | 24 |
+| last180d | 2026-07-05 | 0 | 17 | 8 | 2 | 1 | 25 |
+| 360d | 2026-01-06 | 1 | 22 | 8 | 9 | 3 | 35 |
+| last720d | 2025-01-11 | 5 | 36 | 8 | 23 | 6 | 110 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for q lives in the [x-cmd/install](https://github.com/x-cmd/ins
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:09Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:48:35Z._
